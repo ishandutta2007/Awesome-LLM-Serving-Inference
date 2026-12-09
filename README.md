@@ -127,6 +127,7 @@ Thank you for exploring and contributing to this ecosystem guide! If you find th
 
 - ⭐ **Star** this repository on GitHub.
 - 🍴 **Fork** and share it with your engineering team or community.
+- **[HL-HexCore](https://github.com/HappyLite-AI/HL-HexCore)** — Paged, prefix-sharing, quantized (FP16/INT4/INT2) KV-cache + CUDA attention engine in C++20. Measured **1.78× faster INT4 decode** and **4–8× KV capacity** vs FP16 on Tesla T4 — [public reproducible benchmarks](https://github.com/HappyLite-AI/HL-HexCore/blob/main/benchmarks/STATUS.md) (Colab/Kaggle), FlashInfer-Bench submissions in review.
 - ☕ If you would like to support ongoing updates, please consider buying a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
