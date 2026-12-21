@@ -99,6 +99,9 @@ Sorted in descending order by GitHub stargazers count:
 - ### 🔀 **[LoRAX (Predibase)](https://github.com/predibase/lorax)** [![GitHub_Stars](https://img.shields.io/github/stars/predibase/lorax?style=social&color=white)](https://github.com/predibase/lorax/stargazers)
   **Multi-LoRA fine-tuning serving engine.** Enables serving thousands of task-specific LoRA adapters on top of a single shared base model instance in GPU memory, dynamically swapping adapters per request without latency penalties.
 
+- ### **[AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang)** [![GitHub Stars](https://img.shields.io/github/stars/defai-digital/ax-engine-sglang?style=social)](https://github.com/defai-digital/ax-engine-sglang/stargazers)
+  **Speculative-verification add-on for SGLang on NVIDIA CUDA.** Adds accepted-prefix recurrent-state replay and optional tree verification to DFlash2 for supported models. SGLang continues to provide the serving API and scheduler.
+
 ---
 
 ### 💡 Framework Selection Cheat Sheet
